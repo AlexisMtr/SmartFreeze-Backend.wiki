@@ -14,5 +14,5 @@
 ## .NET Core 2
 Check your installation with
 ```
-dontnet --version
+dotnet --version
 ```
